@@ -13,7 +13,8 @@ width, height, p = image.shape
 
 pixels = image.reshape(width*height, p)
 
-Modele = sklearn.cluster.KMeans(n_clusters=15,n_init="auto").fit(pixels)
+nb_color = 5
+Modele = sklearn.cluster.KMeans(n_clusters=nb_color,n_init="auto").fit(pixels)
 
 cluster = np.round(Modele.cluster_centers_)
 
